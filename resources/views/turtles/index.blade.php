@@ -10,7 +10,7 @@
     @endif
   </h1>
   <p><a href="{{ route('users.index') }}">Все пользователи</a></p>
-  @if ($owner->is(auth()->user())) //показываю токен
+  @if ($owner->is(auth()->user())) <!--показываю токен-->
     <div class="card mb-4 border-primary">
       <div class="card-body">
         <h5 class="card-title">Данные для OAuth2-аутентификации через REST API</h5>
