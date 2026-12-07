@@ -1,0 +1,72 @@
+ПРОВЕРИТЬ ТЕКУЩЕГО ПОЛЬЗОВАТЕЛЯ (OAUTH2)
+GET http://127.0.0.1:8000/api/user
+Accept: application/json
+Authorization: Bearer ВАШ_ТОКЕН
+
+ПОЛУЧИТЬ СПИСОК ВСЕХ ЧЕРЕПАХ
+GET http://127.0.0.1:8000/api/turtles
+Accept: application/json
+Authorization: Bearer ВАШ_ТОКЕН
+
+ПОЛУЧИТЬ ОДНУ ЧЕРЕПАХУ ПО ID
+GET http://127.0.0.1:8000/api/turtles/1
+Accept: application/json
+Authorization: Bearer ВАШ_ТОКЕН
+
+ДОБАВИТЬ ЧЕРЕПАХУ
+POST http://127.0.0.1:8000/api/turtles
+Accept: application/json
+Content-Type: application/json
+Authorization: Bearer ВАШ_ТОКЕН
+
+{
+  "title": "Красноухая черепаха",
+  "type": "Американские пресноводные",
+  "description": "Популярная пресноводная черепаха с характерными красными полосками.",
+  "details": "Отлично чувствует себя в акватеррариуме.",
+  "publication_date": "2026-12-07"
+}
+
+ОБНОВИТЬ ЧЕРЕПАХУ
+PUT http://127.0.0.1:8000/api/turtles/1
+Accept: application/json
+Content-Type: application/json
+Authorization: Bearer ВАШ_ТОКЕН
+
+{
+  "title": "Обновлённая черепаха через API",
+  "type": "Сухопутные",
+  "description": "Описание успешно изменено через PUT-запрос.",
+  "publication_date": "2026-12-07"
+}
+
+ПОЛУЧИТЬ СПИСОК ВСЕХ КОММЕНТАРИЕВ (С ДАННЫМИ ЧЕРЕПАХИ)
+GET http://127.0.0.1:8000/api/comments
+Accept: application/json
+Authorization: Bearer ВАШ_ТОКЕН
+
+ПОЛУЧИТЬ ОДИН КОММЕНТАРИЙ ПО ID
+GET http://127.0.0.1:8000/api/comments/1
+Accept: application/json
+Authorization: Bearer ВАШ_ТОКЕН
+
+ДОБАВИТЬ КОММЕНТАРИЙ
+POST http://127.0.0.1:8000/api/comments
+Accept: application/json
+Content-Type: application/json
+Authorization: Bearer ВАШ_ТОКЕН
+
+{
+  "turtle_id": 1,
+  "body": "Отличная черепаха! Комментарий отправлен через REST API."
+}
+
+ОБНОВИТЬ КОММЕНТАРИЙ
+PUT http://127.0.0.1:8000/api/comments/1
+Accept: application/json
+Content-Type: application/json
+Authorization: Bearer ВАШ_ТОКЕН
+
+{
+  "body": "Отредактированный текст комментария через PUT-запрос."
+}
