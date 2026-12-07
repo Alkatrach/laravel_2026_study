@@ -41,6 +41,10 @@ return [
         'web' => [
             'driver' => 'session',
             'provider' => 'users',
+        ], //тут паспорт
+        'api' => [
+            'driver' => 'passport',
+            'provider' => 'users',
         ],
     ],
 
