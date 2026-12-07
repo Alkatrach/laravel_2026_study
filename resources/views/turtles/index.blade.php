@@ -111,7 +111,6 @@
             </div>
           </div>
         </div>
-<<<<<<< HEAD
       </div>
     @empty
       <p>Черепах пока нет.</p>
@@ -119,11 +118,3 @@
   </div>
 </div>
 @endsection
-=======
-      @empty
-        <p>Черепах пока нет.</p>
-      @endforelse
-    </div>
-  </div>
-@endsection
->>>>>>> 2450a0ac63c4391f7de1be3a9b294f90b7433a15
