@@ -12,10 +12,7 @@ Route::redirect('/', '/turtles');
 Route::middleware('auth')->group(function () {
     Route::get('/users', [UserController::class, 'index'])->name('users.index');
     Route::get('/users/{user}', [UserController::class, 'show'])->name('users.show');
-<<<<<<< HEAD
     Route::post('/tokens/generate', [UserController::class, 'generateToken'])->name('tokens.generate'); //паспорт
-=======
->>>>>>> 2450a0ac63c4391f7de1be3a9b294f90b7433a15
 
     Route::post('/users/{user}/friend', [FriendController::class, 'store'])->name('friends.store');
     Route::delete('/users/{user}/friend', [FriendController::class, 'destroy'])->name('friends.destroy');
