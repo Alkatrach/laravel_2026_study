@@ -11,12 +11,21 @@ use Laravel\Passport\HasApiTokens; //тут паспорт
 
 class User extends Authenticatable
 {
+<<<<<<< HEAD
     use HasFactory, Notifiable, HasApiTokens;
 
     protected $fillable = ['name', 'username', 'email', 'password'];
 
     protected $hidden = ['password', 'remember_token'];
 
+=======
+    use HasFactory, Notifiable;
+
+    protected $fillable = ['name', 'username', 'email', 'password'];
+
+    protected $hidden = ['password', 'remember_token'];
+
+>>>>>>> 2450a0ac63c4391f7de1be3a9b294f90b7433a15
     protected function casts(): array
     {
         return [

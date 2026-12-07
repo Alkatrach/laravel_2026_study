@@ -26,6 +26,7 @@ class UserController extends Controller
 
         return view('turtles.index', ['owner' => $user, 'turtles' => $query->get()]);
     }
+<<<<<<< HEAD
 
     public function generateToken(Request $request)
     {
@@ -35,4 +36,6 @@ class UserController extends Controller
         return back()->with('api_token', $token);
     }
 
+=======
+>>>>>>> 2450a0ac63c4391f7de1be3a9b294f90b7433a15
 }
